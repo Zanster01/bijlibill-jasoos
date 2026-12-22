@@ -1,0 +1,15 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="bijlibill-jasoos"
+version="0.1.0"
+description="Slab-wise electricity bill breakdown, anomaly check and saving tips (sample tariffs, offline)"
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Tushar Parihar"}]
+[project.scripts]
+bijlibill="bijlibill.cli:main"
+[tool.setuptools]
+packages=["bijlibill"]
